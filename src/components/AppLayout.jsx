@@ -1,0 +1,15 @@
+import { Outlet } from 'react-router-dom';
+import SiteFooter from './SiteFooter.jsx';
+import SiteHeader from './SiteHeader.jsx';
+
+export default function AppLayout() {
+  return (
+    <>
+      <SiteHeader />
+      <div className="page">
+        <Outlet />
+      </div>
+      <SiteFooter />
+    </>
+  );
+}

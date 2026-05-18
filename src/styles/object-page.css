@@ -1,0 +1,245 @@
+/* Object authority pages + embedded tonight tool */
+
+.object-page {
+  padding: 0.25rem 0 1rem;
+}
+
+.object-page__hero {
+  max-width: 40rem;
+  margin-bottom: 2.5rem;
+}
+
+.object-page__title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.85rem, 5vw, 2.45rem);
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: #f5f7ff;
+}
+
+.object-page__lede {
+  margin: 0;
+  max-width: 36rem;
+  font-size: clamp(1.02rem, 2.4vw, 1.12rem);
+  line-height: 1.6;
+  color: rgba(200, 210, 240, 0.88);
+}
+
+.tonight-tool {
+  margin-bottom: 3rem;
+  padding-bottom: 0.5rem;
+}
+
+.tonight-tool__intro {
+  max-width: 40rem;
+  margin-bottom: 1.35rem;
+}
+
+.tonight-tool__heading {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.2rem, 3vw, 1.45rem);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  color: #f5f7ff;
+}
+
+.tonight-tool__subline {
+  margin: 0;
+  max-width: 34rem;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: #9aa4c7;
+}
+
+.tonight-tool__surface {
+  width: 100%;
+  margin-bottom: 1.15rem;
+}
+
+.tonight-tool__cta-wrap {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 0.25rem;
+}
+
+.tonight-tool .results {
+  margin-top: 1.75rem;
+}
+
+.object-page__block {
+  max-width: 40rem;
+  margin-bottom: 2.75rem;
+}
+
+.object-page__label {
+  margin: 0 0 1rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(154, 164, 199, 0.88);
+}
+
+.object-page__list {
+  margin: 0;
+  padding: 0 0 0 1.15rem;
+  list-style: none;
+}
+
+.object-page__list li {
+  position: relative;
+  margin: 0 0 0.85rem;
+  padding-left: 0.15rem;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: rgba(220, 228, 255, 0.92);
+}
+
+.object-page__list li::before {
+  content: '';
+  position: absolute;
+  left: -1.15rem;
+  top: 0.65em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(154, 164, 199, 0.45);
+}
+
+.object-page__list li:last-child {
+  margin-bottom: 0;
+}
+
+.object-page__faq {
+  max-width: 42rem;
+  margin-bottom: 1rem;
+}
+
+.object-page__faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.object-page__faq-item {
+  padding-top: 0.15rem;
+}
+
+.object-page__faq-q {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  color: #f5f7ff;
+}
+
+.object-page__faq-a {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: rgba(210, 218, 245, 0.88);
+}
+
+/* Object discovery strip */
+.discovery-strip {
+  margin-top: 0.5rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid rgba(154, 164, 199, 0.1);
+  max-width: 100%;
+}
+
+.discovery-strip__heading {
+  margin: 0 0 1.15rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(154, 164, 199, 0.82);
+}
+
+.discovery-strip__grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .discovery-strip__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.85rem 1rem;
+  }
+}
+
+@media (min-width: 960px) {
+  .discovery-strip__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.discovery-strip__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.85rem 0.9rem;
+  border-radius: 0.9rem;
+  border: 1px solid rgba(154, 164, 199, 0.1);
+  background: rgba(10, 14, 28, 0.4);
+  text-decoration: none;
+  transition:
+    border-color 200ms ease,
+    background 200ms ease,
+    color 200ms ease;
+}
+
+.discovery-strip__card:hover {
+  border-color: rgba(154, 164, 199, 0.2);
+  background: rgba(14, 18, 36, 0.55);
+}
+
+.discovery-strip__name {
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: rgba(240, 243, 255, 0.92);
+}
+
+.discovery-strip__line {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: rgba(154, 164, 199, 0.78);
+}
+
+@media (max-width: 719px) {
+  .object-page__hero {
+    margin-bottom: 2rem;
+  }
+
+  .tonight-tool {
+    margin-bottom: 2.5rem;
+  }
+
+  .object-page__block {
+    margin-bottom: 2.25rem;
+  }
+
+  .object-page__faq-list {
+    gap: 1.5rem;
+  }
+
+  .discovery-strip {
+    padding-top: 2rem;
+  }
+
+  .discovery-strip__grid {
+    gap: 0.65rem;
+  }
+
+  .discovery-strip__card {
+    padding: 0.75rem 0.8rem;
+  }
+}

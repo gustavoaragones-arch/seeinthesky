@@ -1,0 +1,238 @@
+/* Site shell: quiet brand frame (header + footer) */
+
+.site-header {
+  position: relative;
+  z-index: 2;
+  padding: 1.65rem 0 1.15rem;
+}
+
+@media (min-width: 720px) {
+  .site-header {
+    padding: 2.15rem 0 1.35rem;
+  }
+}
+
+.site-header__inner {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 clamp(1.25rem, 4vw, 2.75rem);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.75rem;
+}
+
+.site-header__logo-link {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  line-height: 0;
+  text-decoration: none;
+  transition: opacity 180ms ease;
+}
+
+.site-header__logo-link:hover {
+  opacity: 0.88;
+}
+
+.site-header__logo {
+  display: block;
+  height: 8.46rem;
+  width: auto;
+  max-width: min(39.6rem, 90vw);
+}
+
+.site-header__nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1.25rem;
+}
+
+.site-header__link {
+  font-size: 0.82rem;
+  font-weight: 480;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(154, 164, 199, 0.78);
+  text-decoration: none;
+  padding: 0.2rem 0;
+  transition: color 200ms ease, opacity 200ms ease;
+}
+
+.site-header__link:hover {
+  color: rgba(223, 230, 255, 0.92);
+}
+
+.site-header__link--active {
+  color: rgba(236, 240, 255, 0.95);
+}
+
+.site-footer {
+  position: relative;
+  z-index: 1;
+  margin-top: 3rem;
+  padding: 2.25rem 0 2.75rem;
+  border-top: 1px solid rgba(154, 164, 199, 0.1);
+  background: linear-gradient(180deg, transparent, rgba(4, 6, 14, 0.35));
+}
+
+@media (min-width: 720px) {
+  .site-footer {
+    margin-top: 3.5rem;
+    padding: 2.75rem 0 3.25rem;
+  }
+}
+
+.site-footer__inner {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 clamp(1.25rem, 4vw, 2.75rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+@media (min-width: 720px) {
+  .site-footer__inner {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+}
+
+.site-footer__primary {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 28rem;
+}
+
+.site-footer__copy {
+  margin: 0;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: rgba(154, 164, 199, 0.75);
+}
+
+.site-footer__line {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: rgba(210, 218, 245, 0.72);
+  font-weight: 450;
+}
+
+.site-footer__aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+@media (min-width: 720px) {
+  .site-footer__aside {
+    align-items: flex-end;
+    text-align: right;
+  }
+}
+
+.site-footer__discovery {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+  color: rgba(154, 164, 199, 0.55);
+  font-weight: 450;
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.35rem;
+}
+
+.site-footer__link {
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(154, 164, 199, 0.72);
+  text-decoration: none;
+  transition: color 200ms ease;
+}
+
+.site-footer__link:hover {
+  color: rgba(230, 235, 255, 0.88);
+}
+
+/* Philosophy / legal inner pages */
+.doc-page {
+  padding: 0.5rem 0 1rem;
+  max-width: 40rem;
+}
+
+.doc-page__title {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.35rem, 3vw, 1.65rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #f5f7ff;
+}
+
+.doc-page__section {
+  margin: 0 0 1.75rem;
+}
+
+.doc-page__section h2 {
+  margin: 0 0 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(154, 164, 199, 0.85);
+}
+
+.doc-page__meta {
+  margin: -0.5rem 0 1.5rem;
+  font-size: 0.85rem;
+  color: rgba(154, 164, 199, 0.75);
+}
+
+.doc-page__section p {
+  margin: 0 0 0.85rem;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: rgba(220, 226, 250, 0.9);
+}
+
+.doc-page__section p:last-child {
+  margin-bottom: 0;
+}
+
+.doc-page__section a {
+  color: rgba(199, 210, 254, 0.95);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.doc-page__section a:hover {
+  color: #f5f7ff;
+}
+
+.doc-page__back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+  color: rgba(154, 164, 199, 0.85);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  transition: color 180ms ease;
+}
+
+.doc-page__back:hover {
+  color: rgba(236, 240, 255, 0.95);
+}

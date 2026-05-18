@@ -1,0 +1,122 @@
+/* Search intent / question entry pages — answer-first */
+
+.question-page {
+  padding: 0.25rem 0 1rem;
+}
+
+.question-page__hero {
+  max-width: 42rem;
+  margin-bottom: 1.25rem;
+}
+
+.question-page__title {
+  margin: 0;
+  font-size: clamp(1.85rem, 5vw, 2.45rem);
+  font-weight: 650;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: #f5f7ff;
+}
+
+.question-page__answer-block {
+  max-width: 42rem;
+  margin-bottom: 2.5rem;
+}
+
+.question-page__answer {
+  margin: 0;
+  max-width: 40rem;
+  font-size: clamp(1.05rem, 2.4vw, 1.15rem);
+  line-height: 1.65;
+  color: rgba(228, 235, 255, 0.92);
+  font-weight: 480;
+}
+
+.question-page__block {
+  max-width: 40rem;
+  margin-bottom: 2.75rem;
+}
+
+.question-page__label {
+  margin: 0 0 1rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(154, 164, 199, 0.88);
+}
+
+.question-page__list {
+  margin: 0;
+  padding: 0 0 0 1.15rem;
+  list-style: none;
+}
+
+.question-page__list li {
+  position: relative;
+  margin: 0 0 0.85rem;
+  padding-left: 0.15rem;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: rgba(220, 228, 255, 0.92);
+}
+
+.question-page__list li::before {
+  content: '';
+  position: absolute;
+  left: -1.15rem;
+  top: 0.65em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(154, 164, 199, 0.45);
+}
+
+.question-page__list li:last-child {
+  margin-bottom: 0;
+}
+
+.question-page__faq {
+  max-width: 42rem;
+  margin-bottom: 1rem;
+}
+
+.question-page__faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.question-page__faq-item {
+  padding-top: 0.15rem;
+}
+
+.question-page__faq-q {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  color: #f5f7ff;
+}
+
+.question-page__faq-a {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: rgba(210, 218, 245, 0.88);
+}
+
+@media (max-width: 719px) {
+  .question-page__hero {
+    margin-bottom: 2rem;
+  }
+
+  .question-page__block {
+    margin-bottom: 2.25rem;
+  }
+
+  .question-page__faq-list {
+    gap: 1.5rem;
+  }
+}
